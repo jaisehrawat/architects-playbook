@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cover_image.png" alt="ArchitectsPlaybook: How System Actually Works behind the scenes" width="100%" max-width="800px">
+  <img src="assets/images/cover_image.png" alt="ArchitectsPlaybook: How System Actually Works behind the scenes" width="100%" max-width="800px">
 </p>
 
 <h1 align="center">ArchitectsPlaybook</h1>
